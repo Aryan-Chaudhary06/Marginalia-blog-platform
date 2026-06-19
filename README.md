@@ -7,10 +7,6 @@ in an editorial "engineering notebook" UI: warm paper background, serif
 headlines, monospace metadata, one amber accent. Not another generic
 admin-panel-blue dashboard.
 
-This README covers what the app looks and feels like, local setup, the
-engineering decisions behind the backend's most interview-relevant
-features, and a full step-by-step guide to pushing this project to GitHub.
-
 ---
 
 ## Tech stack
